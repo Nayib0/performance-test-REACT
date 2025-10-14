@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Tester",
+      "email": "admin@test.com",
+      "password": "pass123"
+    }
+  ],
+  "products": [
+    {
+      "sku": "SKU001",
+      "name": "Auriculares X1",
+      "brand": "SoundMax",
+      "quantity": 20,
+      "price": 122,
+      "isActive": true,
+      "category": "Audio",
+      "imageUrl": "",
+      "createdAt": "2025-10-01T10:00:00.000Z"
+    },
+    {
+      "sku": "SKU002",
+      "name": "Teclado Pro",
+      "brand": "KeyKing",
+      "quantity": 10,
+      "price": 89.5,
+      "isActive": true,
+      "category": "Periféricos",
+      "imageUrl": "",
+      "createdAt": "2025-10-02T09:00:00.000Z"
+    },
+    {
+      "sku": "dsa32",
+      "name": "sdf",
+      "brand": "sdfs",
+      "quantity": 22,
+      "price": 22,
+      "isActive": true,
+      "category": "sdfsf",
+      "imageUrl": "",
+      "createdAt": "2025-10-14T15:37:55.849Z"
+    }
+  ]
+}
