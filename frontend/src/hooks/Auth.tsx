@@ -2,9 +2,9 @@ import { createContext, useContext, useState, ReactNode, useEffect } from 'react
 import { login as loginService } from '../services/authService';
 
 interface AuthContextType {
-  login: (email: string, password: string) => Promise<{ token: string; user: any }>;
+  login: (email: string, password: string) => Promise<{ token: string; user: unknown }>;
   logout: () => void;
-  user: any | null;
+  user: unknown | null;
   isAuthenticated: boolean;
 }
 
@@ -16,14 +16,25 @@ const AuthContext = createContext<AuthContextType>({
 });
 
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
-  const [user, setUser] = useState<any | null>(() => {
-    const storedUser = localStorage.getItem('user');
-    return storedUser ? JSON.parse(storedUser) : null;
+  const [user, setUser] = useState< unknown | null>(() => {
+    try {
+      const storedUser = localStorage.getItem('user');
+      return storedUser ? JSON.parse(storedUser) : null;
+    } catch (error: unknown) {
+      console.warn('Error reading user from localStorage:', error);
+      localStorage.removeItem('user'); 
+      return null;
+    }
   });
 
   useEffect(() => {
-    if (!user && localStorage.getItem('user')) {
-      setUser(JSON.parse(localStorage.getItem('user')!));
+    try {
+      const storedUser = localStorage.getItem('user');
+      if (storedUser && !user) {
+        setUser(JSON.parse(storedUser));
+      }
+    } catch {
+      localStorage.removeItem('user');
     }
   }, [user]);
 
@@ -59,4 +70,4 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   );
 };
 
-export const useAuth = () => useContext(AuthContext);
+export const Auth = () => useContext(AuthContext);

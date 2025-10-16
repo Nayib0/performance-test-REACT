@@ -16,7 +16,7 @@
       "price": 122,
       "isActive": true,
       "category": "Audio",
-      "imageUrl": "",
+      "imageUrl": "https://haylou.info/open-graph/haylou-x1-pro-og.jpg",
       "createdAt": "2025-10-01T10:00:00.000Z"
     },
     {
@@ -27,19 +27,41 @@
       "price": 89.5,
       "isActive": true,
       "category": "Periféricos",
-      "imageUrl": "",
+      "imageUrl": "https://thumbs.dreamstime.com/b/teclado-de-computadora-azul-con-colores-rgb-aislados-en-fondo-blanco-d-representaci%C3%B3n-equipo-streaming-y-concepto-espacio-trabajo-224095175.jpg",
       "createdAt": "2025-10-02T09:00:00.000Z"
     },
     {
-      "sku": "dsa32",
-      "name": "sdf",
-      "brand": "sdfs",
+      "sku": "SKU003",
+      "name": "Monitor HD",
+      "brand": "Lenovo",
       "quantity": 22,
       "price": 22,
       "isActive": true,
-      "category": "sdfsf",
-      "imageUrl": "",
+      "category": "Monitores",
+      "imageUrl": "https://assets.mmsrg.com/ada/166325/c1/-/-/ASSET_MMS_143549042?x=194&y=131&format=jpg&quality=80&sp=yes&strip=yes&trim&ex=194&ey=131&align=center&resizesource&unsharp=1.5x1+0.7+0.02&cox=0&coy=0&cdx=194&cdy=131",
       "createdAt": "2025-10-14T15:37:55.849Z"
+    },
+    {
+      "sku": "SKU004",
+      "name": "Diademas Bluetooth",
+      "brand": "Apple",
+      "quantity": 20,
+      "price": 120,
+      "isActive": false,
+      "category": "Audio",
+      "imageUrl": "https://minisocol.vtexassets.com/arquivos/ids/205072-800-800?v=637867965736030000&width=800&height=800&aspect=true",
+      "createdAt": "2025-10-01T10:00:00.000Z"
+    },
+    {
+      "sku": "SKU005",
+      "name": "Mouse Gamer",
+      "brand": "SoundMax",
+      "quantity": 20,
+      "price": 22,
+      "isActive": true,
+      "category": "Periféricos",
+      "imageUrl": "https://m.media-amazon.com/images/I/61bK7KwOa+L._UF894,1000_QL80_.jpg",
+      "createdAt": "2025-10-01T10:00:00.000Z"
     }
   ]
 }

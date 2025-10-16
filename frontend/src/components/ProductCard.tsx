@@ -14,7 +14,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onEdit, onTog
         ${product.isActive ? 'border-green-300' : 'border-gray-300 opacity-90'}
       `}
     >
-      {/* Imagen del producto */}
       <div className="h-40 bg-gray-100 flex items-center justify-center">
         {product.imageUrl ? (
           <img
@@ -23,11 +22,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onEdit, onTog
             className="object-contain h-full w-full"
           />
         ) : (
-          <div className="text-gray-400 text-sm">Sin imagen</div>
+          <div className="text-gray-400 text-sm">No image</div>
         )}
       </div>
 
-      {/* Contenido */}
+
       <div className="p-4 flex flex-col gap-2">
         <div className="flex justify-between items-center">
           <h3 className="text-lg font-semibold text-gray-800">{product.name}</h3>
@@ -41,8 +40,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onEdit, onTog
         </div>
 
         <p className="text-sm text-gray-500">SKU: {product.sku}</p>
-        <p className="text-sm text-gray-500">Marca: <span className="font-medium text-gray-700">{product.brand}</span></p>
-        <p className="text-sm text-gray-500">Categoría: <span className="font-medium text-gray-700">{product.category}</span></p>
+        <p className="text-sm text-gray-500">Brand: <span className="font-medium text-gray-700">{product.brand}</span></p>
+        <p className="text-sm text-gray-500">Category: <span className="font-medium text-gray-700">{product.category}</span></p>
 
         <div className="flex justify-between items-center mt-2">
           <span className="text-lg font-bold text-blue-600">${product.price}</span>
@@ -54,17 +53,17 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onEdit, onTog
             onClick={() => onEdit(product)}
             className="flex-1 bg-yellow-400 text-white font-medium px-3 py-2 rounded-lg hover:bg-yellow-500 transition"
           >
-            ✏️ Editar
+            Edit✏️ 
           </button>
           <button
             onClick={() => onToggleActive(product.sku, !product.isActive)}
             className={`flex-1 font-medium px-3 py-2 rounded-lg transition ${
               product.isActive
-                ? 'bg-red-500 hover:bg-red-600 text-white'
+                ? 'bg-red-700 hover:bg-red-600 text-white'
                 : 'bg-green-500 hover:bg-green-600 text-white'
             }`}
           >
-            {product.isActive ? 'Desactivar' : 'Activar'}
+            {product.isActive ? 'Desactivate' : 'Activate'}
           </button>
         </div>
       </div>

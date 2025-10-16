@@ -25,7 +25,7 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
 
-    // Si el campo es numérico, lo convertimos
+    
     const newValue =
       name === 'quantity' || name === 'price' ? Number(value) : value;
 
@@ -53,7 +53,6 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
         onSubmit={handleSubmit}
         className="grid grid-cols-1 md:grid-cols-2 gap-6"
       >
-        {/* SKU */}
         <div className="flex flex-col">
           <label className="font-semibold text-gray-700 mb-1">SKU *</label>
           <input
@@ -65,9 +64,9 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Nombre */}
+        
         <div className="flex flex-col">
-          <label className="font-semibold text-gray-700 mb-1">Nombre *</label>
+          <label className="font-semibold text-gray-700 mb-1">Name *</label>
           <input
             name="name"
             value={form.name}
@@ -77,9 +76,8 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Marca */}
         <div className="flex flex-col">
-          <label className="font-semibold text-gray-700 mb-1">Marca</label>
+          <label className="font-semibold text-gray-700 mb-1">Brand</label>
           <input
             name="brand"
             value={form.brand}
@@ -89,9 +87,8 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Categoría */}
         <div className="flex flex-col">
-          <label className="font-semibold text-gray-700 mb-1">Categoría</label>
+          <label className="font-semibold text-gray-700 mb-1">Category</label>
           <input
             name="category"
             value={form.category}
@@ -101,9 +98,8 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Cantidad */}
         <div className="flex flex-col">
-          <label className="font-semibold text-gray-700 mb-1">Cantidad</label>
+          <label className="font-semibold text-gray-700 mb-1">Quantity</label>
           <input
             name="quantity"
             type="number"
@@ -114,7 +110,6 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Precio */}
         <div className="flex flex-col">
           <label className="font-semibold text-gray-700 mb-1">Precio ($)</label>
           <input
@@ -128,10 +123,9 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Imagen */}
         <div className="flex flex-col md:col-span-2">
           <label className="font-semibold text-gray-700 mb-1">
-            URL de imagen
+            Image URL
           </label>
           <input
             name="imageUrl"
@@ -142,7 +136,6 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
           />
         </div>
 
-        {/* Activo */}
         <div className="flex items-center gap-2 md:col-span-2 mt-2">
           <input
             type="checkbox"
@@ -152,23 +145,22 @@ export const ProductForm: React.FC<ProductFormProps> = ({ initial, onSave, onCan
             }
             className="w-4 h-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded"
           />
-          <label className="text-gray-700">Producto activo</label>
+          <label className="text-gray-700">Active product</label>
         </div>
 
-        {/* Botones */}
         <div className="flex justify-end gap-4 md:col-span-2 mt-6">
           <button
             type="button"
             onClick={onCancel}
             className="bg-gray-200 text-gray-700 px-5 py-2 rounded-lg font-medium hover:bg-gray-300 transition"
           >
-            Cancelar
+            Cancel
           </button>
           <button
             type="submit"
             className="bg-blue-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-700 transition"
           >
-            {initial ? 'Guardar cambios' : 'Crear producto'}
+            {initial ? 'Save changes' : 'Create product'}
           </button>
         </div>
       </form>

@@ -16,12 +16,12 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
   const login = async (email: string, password: string): Promise<boolean> => {
-    // Simulación de login (puedes reemplazarlo con una petición real)
+   
     if (email === 'admin@admin.com' && password === '1234') {
       setIsAuthenticated(true);
-      return true; // 👈 Retorna éxito
+      return true; 
     }
-    return false; // 👈 Retorna error
+    return false;
   };
 
   const logout = () => {
