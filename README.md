@@ -33,8 +33,8 @@ frontend/
 
 ### 1. Clone the repository
 ```bash
-git clone <repo-url>
-cd <project-folder>
+git clone https://github.com/Nayib0/performance-test-REACT
+cd performance.test-REACT
 ```
 
 ### 2. Install dependencies
@@ -56,7 +56,6 @@ node server.js
 ```
 The backend runs at `http://localhost:4000`.
 
-### 4. Start the frontend
 ```bash
 cd frontend
 npm run dev
@@ -76,7 +75,7 @@ In `backend/db.json` you have a default user:
 
 ## Customization
 - You can add more users and products by editing `db.json`.
-- Styles can be modified in CSS and Tailwind files.
+
 
 ## Stack
 - **Frontend:** React, Vite, Tailwind CSS, TypeScript
